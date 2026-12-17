@@ -1,4 +1,5 @@
 @{from dronecan_dsdlc_helpers import *}@
+@(GENERATED_FILE_HEADER)@
 @{indent = 0}@{ind = '    '*indent}@
 #define CANARD_DSDLC_INTERNAL
 #include <@(msg_header_file_name)>

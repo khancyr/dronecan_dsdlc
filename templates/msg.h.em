@@ -1,4 +1,5 @@
 @{from dronecan_dsdlc_helpers import *}@
+@(GENERATED_FILE_HEADER)@
 #pragma once
 #include <stdbool.h>
 #include <stdint.h>

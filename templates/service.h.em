@@ -1,5 +1,6 @@
 @[if msg.kind == msg.KIND_SERVICE]@
 @{from dronecan_dsdlc_helpers import *}@
+@(GENERATED_FILE_HEADER)@
 #pragma once
 #include <@(msg_header_name_request(msg))>
 #include <@(msg_header_name_response(msg))>

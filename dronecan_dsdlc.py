@@ -233,6 +233,7 @@ if __name__ == '__main__':
     assert not buildlist-builtlist, "%s not built" % (buildlist-builtlist,)
 
     with open(os.path.join(build_dir+'/include/', 'dronecan_msgs.h'), 'w') as f:
+        f.write(GENERATED_FILE_HEADER)
         f.write('#pragma once\n')
         for msg_name in sorted(builtlist):
             include_line = '#include "%s.h"' % (msg_name,)
